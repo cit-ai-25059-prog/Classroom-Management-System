@@ -14,7 +14,7 @@ private:
 public:
     Student(int id = 0, string n = "", string e = "", string p = "", int number = 0);
 
-    void displayInfo() const;
+    void displayInfo() const override;
     void viewClassrooms(const vector<Classroom>& classrooms) const;
     void viewAssignments(const vector<Classroom>& classrooms) const;
     void submitAssignment(Submission& submission);
