@@ -14,7 +14,7 @@ protected:
 
 public:
     User(int id = 0, string n = "", string e = "", string p = "");
-    virtual ~User();
+    ~User();
 
     virtual void displayInfo() const;
     int getUserID() const;
