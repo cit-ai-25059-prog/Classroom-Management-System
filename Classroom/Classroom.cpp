@@ -18,7 +18,7 @@ void Classroom::addStudent(int studentID) {
 }
 
 void Classroom::removeStudent(int studentID) {
-    for (size_t i = 0; i < studentIDs.size(); i++) {
+    for (int i = 0; i < studentIDs.size(); i++) {
         if (studentIDs[i] == studentID) {
             studentIDs.erase(studentIDs.begin() + i);
             cout << "Student removed." << endl;
@@ -43,7 +43,7 @@ void Classroom::displayStudents() const {
         cout << "No students." << endl;
         return;
     }
-    for (size_t i = 0; i < studentIDs.size(); i++)
+    for (int i = 0; i < studentIDs.size(); i++)
         cout << studentIDs[i] << endl;
 }
 
@@ -64,7 +64,7 @@ void Classroom::displayAssignments() const {
         cout << "No assignments in this classroom." << endl;
         return;
     }
-    for (size_t i = 0; i < assignments.size(); i++) {
+    for (int i = 0; i < assignments.size(); i++) {
         assignments[i].displayAssignment();
         cout << "--------------------" << endl;
     }
@@ -75,7 +75,7 @@ void Classroom::displayAnnouncements() const {
         cout << "No announcements." << endl;
         return;
     }
-    for (size_t i = 0; i < announcements.size(); i++) {
+    for (int i = 0; i < announcements.size(); i++) {
         announcements[i].displayAnnouncement();
         cout << "--------------------" << endl;
     }
@@ -86,7 +86,7 @@ void Classroom::displayMaterials() const {
         cout << "No course materials." << endl;
         return;
     }
-    for (size_t i = 0; i < materials.size(); i++) {
+    for (int i = 0; i < materials.size(); i++) {
         materials[i].displayMaterial();
         cout << "--------------------" << endl;
     }
@@ -101,7 +101,7 @@ int Classroom::getTeacherID() const {
 }
 
 bool Classroom::hasStudent(int studentID) const {
-    for (size_t i = 0; i < studentIDs.size(); i++)
+    for (int i = 0; i < studentIDs.size(); i++)
         if (studentIDs[i] == studentID)
             return true;
     return false;
