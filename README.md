@@ -25,13 +25,12 @@ The project consists of eight classes:
 
 ## OOP Concepts Used
 
-- Encapsulation: Using private and protected data members to organize and protect class data.
+- Encapsulation: Using private data members to organize and protect class data.
 - Inheritance: Student and Teacher classes inherit common properties and functions from the User class.
 - Polymorphism: Using virtual functions and function overriding in the User, Student, and Teacher classes.
 - Constructors: Initializing objects when they are created.
 - Composition: The Classroom class contains collections of assignments, announcements, and course materials.
 - Vectors: Using the C++ vector container to store multiple students, classrooms, and other objects.
-- Member Functions: Using class functions to perform different operations.
 
 ## Project Structure
 
